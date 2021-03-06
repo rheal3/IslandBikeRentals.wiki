@@ -1,4 +1,4 @@
-# User Stories
+### User Stories
 
 **rental form**
 > As a _holiday goer_ I want a simple rental form so I can have a stress free way to rent a bicycle.  
