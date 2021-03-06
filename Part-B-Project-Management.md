@@ -1,4 +1,9 @@
-### T4A2 Part B
+### T4A2 Part B Project Management
+
+This project was managed through [Notion](https://www.notion.so/2e265d85058c4f4294840492f8e12cd4?v=8a146125c84a4eadbd150c974caad7af).
+
+Note: All tasks were assigned to myself as I was the only person working on this project. :)
+
 **25-27 February 2021**  
 Due to illness I did not get much done, though I was able to deploy my app using Heroku!  
 
