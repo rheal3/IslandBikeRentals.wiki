@@ -23,3 +23,7 @@ Due to illness I did not get much done, though I was able to deploy my app using
 
 **05 March 2021**
 [[https://github.com/rheal3/IslandBikeRentals/blob/master/docs/notion/2021-03-05.png]]
+
+
+**11 March 2021**
+[[https://github.com/rheal3/IslandBikeRentals/blob/master/docs/notion/2021-03-11.png]]
